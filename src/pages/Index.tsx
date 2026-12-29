@@ -38,7 +38,7 @@ const projects = [
 
 const stats = [
   { value: "1+", label: "Years Exp." },
-  { value: "16", label: "Years Old" },
+  { value: "17", label: "Years Old" },
   { value: "3+", label: "Projects" },
   { value: "6", label: "Clients" },
 ];
